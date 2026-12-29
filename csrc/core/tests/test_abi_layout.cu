@@ -116,8 +116,8 @@ int main() {
     return 1;
   }
 
-  if (num_structs != 169u) {
-    std::fprintf(stderr, "[FAIL] expected 169 guarded ABI structs, got %zu\n",
+  if (num_structs != 173u) {
+    std::fprintf(stderr, "[FAIL] expected 173 guarded ABI structs, got %zu\n",
                  num_structs);
     return 1;
   }
@@ -242,6 +242,10 @@ int main() {
   static_assert(sizeof(OnecatNgramMultiheadGateAddDesc) > 0, "empty desc");
   static_assert(sizeof(OnecatInterleavedRopeJoinDesc) > 0, "empty desc");
   static_assert(sizeof(OnecatMlaLatentAttnDesc) > 0, "empty desc");
+  static_assert(sizeof(OnecatInterleavedRopeJoinI8Desc) > 0, "empty desc");
+  static_assert(sizeof(OnecatMlaLatentAttnI8Desc) > 0, "empty desc");
+  static_assert(sizeof(OnecatInterleavedRopeJoinFp8DsDesc) > 0, "empty desc");
+  static_assert(sizeof(OnecatMlaLatentAttnFp8DsDesc) > 0, "empty desc");
   static_assert(sizeof(OnecatCompressedIndexPoolDesc) > 0, "empty desc");
   static_assert(sizeof(OnecatCompressedIndexTopkDesc) > 0, "empty desc");
 
